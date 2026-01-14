@@ -1,0 +1,10 @@
+__pycache__/
+*/__pycache__/
+.pyc
+*.egg-info/
+.DS_Store
+*.bin
+
+# Data files
+data/images/
+data/pdfs/
